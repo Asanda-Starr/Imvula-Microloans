@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imvula Microloans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="Imvula Microloans Logo" class="logo">
+    <h1>Apply for a Loan Today</h1>
+    <button id="applyBtn">Apply Now</button>
+  </header>
+
+  <!-- Description -->
+  <section class="description">
+    <p>
+      Welcome to <strong>Imvula Microloans</strong> — helping you achieve your goals with fast,
+      reliable, and flexible loans. Your dreams are just a click away!
+    </p>
+  </section>
+
+  <!-- Sign Up -->
+  <section class="signup">
+    <h2>Sign Up</h2>
+    <form id="signupForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </section>
+
+  <!-- Loan Application Modal -->
+  <div id="loanModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Loan Application</h2>
+      <form id="loanForm" enctype="multipart/form-data">
+        <input type="text" name="fullname" placeholder="Full Name" required>
+        <input type="number" name="amount" placeholder="Loan Amount" required>
+        <label>Upload ID Proof:</label>
+        <input type="file" name="idProof" accept=".pdf,.jpg,.png" required>
+        <label>Upload Bank Statement:</label>
+        <input type="file" name="bankStatement" accept=".pdf,.jpg,.png" required>
+        <label>Upload Proof of Address:</label>
+        <input type="file" name="addressProof" accept=".pdf,.jpg,.png" required>
+        <button type="submit">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <footer>
+    <div class="contact">
+      <img src="ncr_logo.png" alt="NCR Logo" class="ncr">
+      <p>📞 0710013618 | 📧 imvulamicroloans@gmail.com</p>
+    </div>
+    <a href="https://wa.me/27710013618" target="_blank" class="whatsapp-float">
+      <img src="whatsapp_icon.png.png" alt="WhatsApp">
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
